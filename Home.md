@@ -1,5 +1,5 @@
-![](https://raw.githubusercontent.com/JDingle77/UCLAnus/main/frontend/src/Components/Images/poop.png) 
-# UCLAnus
+
+<img width="300" alt="Screen Shot 2024-03-10 at 1 46 05 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/04f961c8-24c5-4b2e-b0ec-36d03e0c4a57">
 
 1. [Getting Started](#installation)
 2. [Logging In](#log)
