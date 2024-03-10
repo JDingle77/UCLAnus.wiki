@@ -5,7 +5,7 @@
 
 <a name="installation"/>
 
-## Installation
+## Installation + Deployment
 
 ### System Requirements
 * [Node](https://nodejs.org/en/download)
