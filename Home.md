@@ -3,6 +3,7 @@
 
 1. [Getting Started](#installation)
 2. [Logging In](#log)
+3. [Map + Filters](#map)
 
 <a name="installation"/>
 
@@ -50,5 +51,13 @@ After clicking sign in, you should be brought to the following page. Enter your 
 To verify that you've been signed in, the sign in button should have changed to this.
 
 <img width="246" alt="Screen Shot 2024-03-10 at 1 46 05 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/44721d70-4e09-40e2-ab8d-ab3f0d966ebe">
+
+<a name="map"/>
+
+## Map + Filter
+
+If you have the MapAPI key added, your map on the homepage should look like the following. The red location icons represent the bathroom, the blue circle icon represents your current location, if you've allowed location services.
+
+<img width="609" alt="Screen Shot 2024-03-10 at 2 12 04 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/c575b708-5c56-40ec-ba3f-ca2293d8fcee">
 
 
