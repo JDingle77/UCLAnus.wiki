@@ -39,4 +39,6 @@ In order to run the app with Google Maps API, you must place your Google API key
 <a name="log"/>
 
 ## Logging In
-UCLAnus currently uses Github Single Sign On to handle login procedures.
+
+UCLAnus currently uses Github Single Sign On to handle login procedures. On the right hand side of the navigation bar, there should be a button located for you to sign in.
+<img width="1712" alt="Screen Shot 2024-03-10 at 1 27 06 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/244a8c7e-c0f5-4670-9145-b11b2e3715b6">
