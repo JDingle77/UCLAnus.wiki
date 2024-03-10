@@ -6,3 +6,7 @@
 <a name="installation"/>
 
 ## Installation
+
+### System Requirements
+* [Node](https://nodejs.org/en/download)
+* [MongoDB](https://www.mongodb.com/docs/manual/installation/)
