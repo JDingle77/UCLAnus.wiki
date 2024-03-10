@@ -60,4 +60,11 @@ If you have the MapAPI key added, your map on the homepage should look like the 
 
 <img width="609" alt="Screen Shot 2024-03-10 at 2 12 04 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/c575b708-5c56-40ec-ba3f-ca2293d8fcee">
 
+Hovering over the red icons brings shows you the name of the bathroom, and clicking the icon will bring you to the bathrooms page.
 
+To filter out for certain bathrooms, you can use the filter button on the left hand side to bring up a filter dialog.
+
+<img width="296" alt="Screen Shot 2024-03-10 at 2 15 44 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/63600001-80a9-45a1-b289-31023d34f695">
+<img width="296" alt="Screen Shot 2024-03-10 at 2 15 50 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/492af8e1-224d-43a8-87e8-3dfb8576b425">
+
+Adjusting the filter dialogs allows you to filter out by distance, rating, and which gender each bathroom has. Also, you can see directly on the bathroom list which genders the bathroom have, some pictures of the bathroom, and about how far the bathroom is from your current distance.
