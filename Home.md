@@ -19,7 +19,7 @@
 4. In both terminal windows, `npm install` to install the dependencies
 5. In both terminal windows, run `npm start` to started the webpage
 
-In order to run the app with GithubSSO, you must place your Github API key information in a file at `/backend/githubsso.json` in the following format.
+In order to run the app with GithubSSO, you must create a file at `/backend/githubsso.json` in the following format:
 ```
 {
     "clientID": "placeholder",
@@ -28,7 +28,7 @@ In order to run the app with GithubSSO, you must place your Github API key infor
 }
 ```
 
-In order to run the app with Google Maps API, you must place your Google API key information in a file at `/frontend/src/Components/mapsapikey.json` in the following format.
+In order to run the app with Google Maps API, you must place your Google API key information in the file at `/frontend/src/Components/mapsapikey.json` in the following format:
 ```
 {
     "mapsApiKey": "placeholder",
@@ -42,3 +42,8 @@ In order to run the app with Google Maps API, you must place your Google API key
 
 UCLAnus currently uses Github Single Sign On to handle login procedures. On the right hand side of the navigation bar, there should be a button located for you to sign in.
 <img width="1712" alt="Screen Shot 2024-03-10 at 1 27 06 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/244a8c7e-c0f5-4670-9145-b11b2e3715b6">
+
+After clicking Sign In, you should be brought to the following page. Enter your login information, and accept any requests for access.
+
+<img width="592" alt="Screen Shot 2024-03-10 at 1 33 24 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/9e9686b9-82d3-4b95-a82a-dc98d70b96f0">
+
