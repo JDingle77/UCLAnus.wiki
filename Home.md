@@ -90,6 +90,23 @@ After filling out the review form, hit submit and the window should refresh and 
 
 ## Personal Profile
 
+After logging in, clicking on the "my Account" button in the top right will bring you to a personal account page.
+
+Here, one can edit their name and username and see their reviews.
+
+The personal profile also has the "favorites" feature. On the home page, hitting
+<img width="37" alt="Screen Shot 2024-03-11 at 10 46 14 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/72e82059-fdf9-4d75-b655-3e66fe5fe538"> or hitting 
+<img width="187" alt="Screen Shot 2024-03-11 at 10 46 00 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/d3ea61a1-1026-470b-9c2d-d2f2a474fad9">
+on the main restroom page will add the elements to our favorites. After hitting the buttons, they will respectively look like
+<img width="41" alt="Screen Shot 2024-03-11 at 10 47 21 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/9b8032a5-a04a-442d-a999-aff286dfa753"> and <img width="109" alt="Screen Shot 2024-03-11 at 10 47 32 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/fec68d2d-2876-4265-853b-5413584d13b2">.
+
+One can see their favorited bathrooms on their personal profile page.
+
+<img width="500" alt="Screen Shot 2024-03-11 at 10 48 23 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/59bcbe5b-7328-4ceb-90fd-8cad0fe66d02">
+
+By simply clicking the button again, it's easy to unfavorite a restroom.
+
 <a name="report"/>
 
 ## Reports
+
