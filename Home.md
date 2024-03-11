@@ -3,7 +3,10 @@
 
 1. [Getting Started](#installation)
 2. [Logging In](#log)
-3. [Map + Filters](#map)
+3. [Map and Filters](#map)
+4. [Seeing and Leaving Reviews](#reviews)
+5. [Personal Profile](#personal)
+6. [Reports](#report)
 
 <a name="installation"/>
 
@@ -68,3 +71,15 @@ To filter out for certain bathrooms, you can use the filter button on the left h
 <img width="296" alt="Screen Shot 2024-03-10 at 2 15 50 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/492af8e1-224d-43a8-87e8-3dfb8576b425">
 
 Adjusting the filter dialogs allows you to filter out by distance, rating, and which gender each bathroom has. Also, you can see directly on the bathroom list which genders the bathroom have, some pictures of the bathroom, and about how far the bathroom is from your current distance.
+
+<a name="reviews"/>
+
+## Seeing and Leaving Reviews
+
+<a name="personal"/>
+
+## Personal Profile
+
+<a name="report"/>
+
+## Reports
