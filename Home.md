@@ -76,6 +76,16 @@ Adjusting the filter dialogs allows you to filter out by distance, rating, and w
 
 ## Seeing and Leaving Reviews
 
+To see a bathrooms reviews, click on the arrow in the home bar which will bring you to the main room page <img width="250" alt="Screen Shot 2024-03-11 at 10 31 00 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/6127ee6a-061d-4a28-b321-0ddfc5f0c008">
+
+On this page, all the reviews should be visible with the number of stars, username of review, along with a description (if any).
+
+To leave a review, hit the "Write A Review" button
+<img width="100" alt="Screen Shot 2024-03-11 at 10 35 12 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/f87a8b65-37c9-41b0-9b95-146389772fe7"> which will open up a dialog box to leave a review.
+
+After filling out the review form, hit submit and the window should refresh and show the new review.
+
+
 <a name="personal"/>
 
 ## Personal Profile
