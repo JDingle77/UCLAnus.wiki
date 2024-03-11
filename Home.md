@@ -92,7 +92,7 @@ After filling out the review form, hit submit and the window should refresh and 
 
 After logging in, clicking on the "my Account" button in the top right will bring you to a personal account page.
 
-Here, one can edit their name and username and see their reviews.
+Here, you can edit you name and username and see your reviews.
 
 The personal profile also has the "favorites" feature. On the home page, hitting
 <img width="37" alt="Screen Shot 2024-03-11 at 10 46 14 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/72e82059-fdf9-4d75-b655-3e66fe5fe538"> or hitting 
@@ -100,13 +100,22 @@ The personal profile also has the "favorites" feature. On the home page, hitting
 on the main restroom page will add the elements to our favorites. After hitting the buttons, they will respectively look like
 <img width="41" alt="Screen Shot 2024-03-11 at 10 47 21 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/9b8032a5-a04a-442d-a999-aff286dfa753"> and <img width="109" alt="Screen Shot 2024-03-11 at 10 47 32 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/fec68d2d-2876-4265-853b-5413584d13b2">.
 
-One can see their favorited bathrooms on their personal profile page.
+You can see your favorited bathrooms on your personal profile page.
 
 <img width="500" alt="Screen Shot 2024-03-11 at 10 48 23 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/59bcbe5b-7328-4ceb-90fd-8cad0fe66d02">
 
-By simply clicking the button again, it's easy to unfavorite a restroom.
+By simply clicking the button again, it's also possible to unfavorite a restroom.
 
 <a name="report"/>
+
+To report a bathroom, simply hit the report bathroom button 
+<img width="119" alt="Screen Shot 2024-03-11 at 10 52 51 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/0e13bba8-481d-47bc-a8bd-9660acd71195"> and confirm on the dialog box that pops up.
+
+After a bathroom is reported, the main page will indicate so by making the reviews text red
+<img width="201" alt="Screen Shot 2024-03-11 at 10 52 54 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/0d2eb488-e750-40b3-b0f0-663fef342f9c">. On the main bathroom page, there will also be a dialog box to indicate the report.
+<img width="200" alt="Screen Shot 2024-03-11 at 10 52 58 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/c76b8bec-fa0f-4f58-8722-ed29ada6f194">
+
+
 
 ## Reports
 
