@@ -108,6 +108,8 @@ By simply clicking the button again, it's also possible to unfavorite a restroom
 
 <a name="report"/>
 
+## Reports
+
 To report a bathroom, simply hit the report bathroom button 
 <img width="119" alt="Screen Shot 2024-03-11 at 10 52 51 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/0e13bba8-481d-47bc-a8bd-9660acd71195"> and confirm on the dialog box that pops up.
 
@@ -117,5 +119,4 @@ After a bathroom is reported, the main page will indicate so by making the revie
 
 
 
-## Reports
 
