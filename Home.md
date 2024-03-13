@@ -44,6 +44,8 @@ In order to run the app with Google Maps API, you must place your Google API key
 
 ## Logging In
 
+[Log In Story](https://github.com/JDingle77/UCLAnus/issues/12)
+
 UCLAnus currently uses Github Single Sign On to handle login procedures. On the right hand side of the navigation bar, there should be a button located for you to sign in.
 <img width="1712" alt="Screen Shot 2024-03-10 at 1 27 06 PM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/244a8c7e-c0f5-4670-9145-b11b2e3715b6">
 
@@ -58,6 +60,10 @@ To verify that you've been signed in, the sign in button should have changed to 
 <a name="map"/>
 
 ## Map + Filter
+
+[Map Story](https://github.com/JDingle77/UCLAnus/issues/10)
+
+[Filter Story](https://github.com/JDingle77/UCLAnus/issues/11)
 
 If you have the MapAPI key added, your map on the homepage should look like the following. The red location icons represent the bathroom, the blue circle icon represents your current location, if you've allowed location services.
 
@@ -76,6 +82,8 @@ Adjusting the filter dialogs allows you to filter out by distance, rating, and w
 
 ## Seeing and Leaving Reviews
 
+[Restroom Epic](https://github.com/JDingle77/UCLAnus/issues/14)
+
 To see a bathrooms reviews, click on the arrow in the home bar which will bring you to the main room page <img width="250" alt="Screen Shot 2024-03-11 at 10 31 00 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/6127ee6a-061d-4a28-b321-0ddfc5f0c008">
 
 On this page, all the reviews should be visible with the number of stars, username of review, along with a description (if any).
@@ -89,6 +97,8 @@ After filling out the review form, hit submit and the window should refresh and 
 <a name="personal"/>
 
 ## Personal Profile
+
+[Profile Story](https://github.com/JDingle77/UCLAnus/issues/30)
 
 After logging in, clicking on the "my Account" button in the top right will bring you to a personal account page.
 
@@ -109,6 +119,8 @@ By simply clicking the button again, it's also possible to unfavorite a restroom
 <a name="report"/>
 
 ## Reports
+
+[Report Story](https://github.com/JDingle77/UCLAnus/issues/22)
 
 To report a bathroom, simply hit the report bathroom button 
 <img width="119" alt="Screen Shot 2024-03-11 at 10 52 51 AM" src="https://github.com/JDingle77/UCLAnus/assets/36338580/0e13bba8-481d-47bc-a8bd-9660acd71195"> and confirm on the dialog box that pops up.
